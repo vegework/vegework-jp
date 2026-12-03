@@ -95,7 +95,19 @@ th { background: var(--green-pale); color: var(--green-dark); white-space: nowra
 footer { background: var(--green-dark); color: #cfe0d5; padding: 40px 0; font-size: 13px; text-align: center; }
 footer p { color: #cfe0d5; font-size: 13px; margin: 0; }
 footer a { color: #fff; text-decoration: underline; margin: 0 10px; }
+.rel-pages { margin-top: 48px; }
+.rel-pages .rel-head { font-family: var(--serif); font-size: clamp(16px, 2.4vw, 19px); font-weight: 700; color: var(--green-dark); margin: 0 0 14px; }
+.rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 720px) { .rel-grid { grid-template-columns: 1fr; } }
+.rel-card { display: flex; flex-direction: column; gap: 4px; padding: 16px 16px; background: #fff; border: 1.5px solid var(--line); border-radius: 10px; color: inherit; text-decoration: none; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.rel-card:hover { border-color: var(--green); box-shadow: 0 10px 28px rgba(18,64,42,.16); transform: translateY(-2px); }
+.rel-card.guide { background: var(--green-pale); border-color: var(--green); }
+.rel-card .rel-step { font-size: 11px; font-weight: 700; letter-spacing: .12em; color: var(--accent); }
+.rel-card .rel-title { font-weight: 700; font-size: 15px; color: var(--green-dark); }
+.rel-card .rel-title::after { content: " →"; }
+.rel-card .rel-text { font-size: 12.5px; color: var(--ink-soft); line-height: 1.7; }
 </style>
+<script src="/assets/js/entry.js" defer></script>
 </head>
 <body>
 
@@ -189,9 +201,18 @@ footer a { color: #fff; text-decoration: underline; margin: 0 10px; }
 
 <p class="sign">株式会社ベジワーク　代表取締役　一ツ木 崇之</p>
 
+<nav class="rel-pages" aria-label="関連する機能のページ">
+<p class="rel-head">このコラムに関連する vegework の機能</p>
+<div class="rel-grid">
+<a class="rel-card" href="niuke-system.html"><span class="rel-step">STEP 1</span><span class="rel-title">荷受（入荷）</span><span class="rel-text">入荷の登録、過去の入荷のコピー、出荷データの取り込み</span></a>
+<a class="rel-card" href="bunka-system.html"><span class="rel-step">STEP 2</span><span class="rel-title">分荷</span><span class="rel-text">カードとマトリクスで入力、よく分荷する買人を候補に表示</span></a>
+<a class="rel-card guide" href="seika-shijou-system.html"><span class="rel-step">はじめての方へ</span><span class="rel-title">青果市場システムとは？</span><span class="rel-text">業務の流れ、販売管理システムとの違い、選び方のポイント</span></a>
+</div>
+</nav>
+
 <a class="about" href="/#contact">
-<p>株式会社ベジワークは、青果卸売市場向けの営業管理SaaS「vegework」を開発・提供しています。市場ごとに異なる業務のやり方はそのままに、仕組みだけを変えることを目指しています。</p>
-<span class="about-btn">お問い合わせはこちら</span>
+<p>人手が減るなかで、まずは入荷・分荷の入力や帳票づくりから手間を減らしたい方へ。貴社の市場に vegework が合うかどうか、資料と30分のオンラインミーティングでご判断ください。</p>
+<span class="about-btn">自社の業務に合うか相談する（資料もお送りします）</span>
 </a>
 </article>
 

@@ -93,7 +93,22 @@ header { position: sticky; top: 0; z-index: 100; background: rgba(253,253,251,.9
 .nav a { text-decoration: none; }
 .logo { display: flex; align-items: center; gap: 12px; }
 .logo img { height: 34px; width: auto; }
-.back { font-size: 14px; font-weight: 700; color: var(--green); }
+.logo small { font-family: var(--sans); font-size: 11px; font-weight: 500; color: var(--ink-soft); letter-spacing: .06em; }
+@media (max-width: 640px) { .logo small { display: none; } }
+/* ヘッダーのメニュー（TOP と共通） */
+.nav-links { display: flex; gap: 28px; align-items: center; font-size: 14px; font-weight: 500; }
+.nav-links a { color: var(--ink); }
+.nav-links a:hover { color: var(--green); }
+.nav-links .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 700; padding: 12px 28px; border-radius: 6px; transition: background .2s; border: none; font-size: 15px; font-family: var(--sans); line-height: 1.5; }
+.nav-links .btn:hover { background: var(--green-dark); color: #fff; }
+.nav-links .btn.ghost { background: transparent; color: var(--green); border: 1.5px solid var(--green); }
+.nav-links .btn.ghost:hover { background: var(--green-pale); }
+.nav-links .login-btn { padding: 11px 20px; }
+@media (max-width: 800px) {
+  .nav-links a:not(.btn) { display: none; }
+  .nav-links .login-btn { display: none; }
+  .nav-links .btn { padding: 10px 22px; font-size: 14px; white-space: nowrap; }
+}
 main.wrap { padding-top: 64px; padding-bottom: 96px; }
 .col-label { font-size: 13px; letter-spacing: .25em; color: var(--green); font-weight: 700; margin-bottom: 12px; }
 h1 { font-family: var(--serif); font-size: clamp(24px, 4.2vw, 34px); font-weight: 900; line-height: 1.5; }
@@ -137,9 +152,18 @@ ol.flow { counter-reset: none; }
 .shot-fig { margin: 8px 0 28px; }
 .shot-fig img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgba(18,64,42,.10); }
 .shot-fig figcaption { font-size: 12px; color: var(--ink-soft); margin-top: 8px; }
-footer { background: var(--green-dark); color: #cfe0d5; padding: 40px 0; font-size: 13px; text-align: center; }
-footer p { color: #cfe0d5; font-size: 13px; margin: 0; }
-footer a { color: #fff; text-decoration: underline; margin: 0 10px; }
+/* footer（TOP と共通） */
+footer { background: var(--green-dark); color: #cfe0d5; padding: 48px 0 32px; font-size: 13px; line-height: 1.9; }
+footer p { margin: 0; }
+footer a { color: inherit; text-decoration: none; }
+.foot-wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.foot-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 32px; }
+.foot-logo { font-family: var(--serif); font-weight: 900; font-size: 20px; color: #fff; display: flex; align-items: center; gap: 10px; margin-bottom: 8px !important; }
+.foot-logo img { height: 26px; width: auto; }
+.foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.foot-links a:hover { color: #fff; }
+.ai-credit { text-align: center; font-size: 12px; opacity: .8; margin-bottom: 20px !important; line-height: 1.9; }
+.copy { text-align: center; opacity: .85; font-size: 12px; }
 /* ほかの機能のページへのボックス（トップの「機能ごとに詳しく見る」と同じ見た目・2026-11-03） */
 .fl-more-pages { margin-top: 56px; }
 .fl-more-pages .fl-head { font-family: var(--serif); font-size: clamp(17px, 2.6vw, 20px); font-weight: 700; color: var(--green-dark); text-align: center; margin: 0 0 6px; }
@@ -164,8 +188,16 @@ footer a { color: #fff; text-decoration: underline; margin: 0 10px; }
 
 <header>
   <div class="nav">
-    <a class="logo" href="/"><img src="assets/img/logo.svg" alt="vegework"></a>
-    <a class="back" href="/">← トップページへ戻る</a>
+    <a class="logo" href="/"><img src="assets/img/logo.svg" alt="vegework" width="732" height="183"><small>株式会社ベジワーク</small></a>
+    <nav class="nav-links">
+      <a href="/#problem">課題と解決</a>
+      <a href="/#custom">カスタマイズSaaS</a>
+      <a href="/#price">料金</a>
+      <a href="/#column">コラム</a>
+      <a href="/#company">会社情報</a>
+      <a href="/#contact" class="btn">お問い合わせ</a>
+      <a href="https://rcns.vegework.com/" target="_blank" rel="noopener" class="btn ghost login-btn">ログイン</a>
+    </nav>
   </div>
 </header>
 
@@ -260,9 +292,24 @@ footer a { color: #fff; text-decoration: underline; margin: 0 10px; }
 </main>
 
 <footer>
-  <div class="wrap">
-    <p><a href="/">TOP</a><a href="seika-shijou-system.html">青果市場システムとは</a><a href="seika-shijou-yougo.html">青果市場の用語集</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a></p>
-    <p style="margin-top:12px; opacity:.6;">© 2026 vegework inc.</p>
+  <div class="foot-wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-logo"><img src="assets/img/icon.png" alt="" width="380" height="366">vegework</p>
+        <p>株式会社ベジワーク<br>〒105-0013 東京都港区浜松町2丁目7-15 浜松町三電舎ビル 901号室</p>
+      </div>
+      <nav class="foot-links">
+        <a href="/">TOP</a>
+        <a href="terms.html">利用規約</a>
+        <a href="seika-shijou-system.html">青果市場システムとは</a>
+        <a href="seika-shijou-yougo.html">青果市場の用語集</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="/#contact">お問い合わせ</a>
+        <a href="https://rcns.vegework.com/" target="_blank" rel="noopener">vegework ログイン</a>
+      </nav>
+    </div>
+    <p class="ai-credit">このWebサイトは、デザイン・画像生成・コーディングまで、すべてAIを活用して自社で制作しました。<br>vegework の開発にも、AIエージェントをフル活用しています。</p>
+    <p class="copy">© 2026 vegework inc.</p>
   </div>
 </footer>
 

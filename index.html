@@ -305,6 +305,7 @@ a.column-card:hover { box-shadow: 0 12px 32px rgba(18,64,42,.12); transform: tra
 @media (max-width: 640px) { .form .row2 { grid-template-columns: 1fr; } }
 .form .privacy { font-size: 12px; color: var(--ink-soft); text-align: center; }
 .form .privacy a { text-decoration: underline; }
+.form .demo-note { margin: 8px 0 0; font-size: 12.5px; line-height: 1.8; color: var(--green-dark); background: var(--green-pale); border-radius: 8px; padding: 10px 14px; }
 .form .hp { position: absolute; left: -9999px; top: -9999px; }
 .form .optin { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--ink-soft); }
 .form .optin input { width: auto; }
@@ -653,7 +654,7 @@ footer { background: var(--green-dark); color: #cfe0d5; padding: 48px 0 32px; fo
   <div class="wrap">
     <p class="sec-label reveal" style="text-align:center">Contact</p>
     <h2 class="sec-title reveal" style="text-align:center">まずは、資料をご覧ください。</h2>
-    <p class="contact-lead reveal">しつこい営業電話は行いません。貴社の市場に vegework が合うかどうか、資料と30分のオンラインミーティングでご判断ください。</p>
+    <p class="contact-lead reveal">しつこい営業電話は行いません。貴社の市場に vegework が合うかどうか、資料と30分のオンラインミーティングでご判断ください。実際の画面を見てみたい方は、お問い合わせ種別で「画面を見てみたい（オンラインデモ）」をお選びください。</p>
     <form class="form reveal" id="contact-form" novalidate>
       <div class="row2">
         <div><label>会社名<span class="req">必須</span></label><input type="text" name="company" required placeholder="株式会社〇〇青果"></div>
@@ -670,10 +671,12 @@ footer { background: var(--green-dark); color: #cfe0d5; padding: 48px 0 32px; fo
           <option value="">選択してください</option>
           <option>資料がほしい</option>
           <option>導入を検討している</option>
+          <option>画面を見てみたい（オンラインデモ）</option>
           <option>サービスについて質問したい</option>
           <option>メディア掲載に関するお問い合わせ</option>
           <option>その他</option>
         </select>
+        <p class="demo-note" id="demo-note" hidden>オンラインデモでは、導入先の市場向けに作った画面を例にご覧いただきます。vegework は市場ごとに仕様を固めてから画面・機能を作り変えるカスタマイズSaaSのため、貴社で実際にお使いいただく画面は、ヒアリングと現場視察をもとに貴社の業務に合わせたものになります。</p>
       </div>
       <div><label>お問い合わせ内容</label><textarea rows="4" name="message" placeholder="ご自由にお書きください"></textarea></div>
       <div class="hp" aria-hidden="true"><label>ウェブサイト</label><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
@@ -701,6 +704,7 @@ footer { background: var(--green-dark); color: #cfe0d5; padding: 48px 0 32px; fo
         <a href="#top">TOP</a>
         <a href="terms.html">利用規約</a>
         <a href="seika-shijou-system.html">青果市場システムとは</a>
+        <a href="seika-shijou-yougo.html">青果市場の用語集</a>
         <a href="privacy.html">プライバシーポリシー</a>
         <a href="#contact">お問い合わせ</a>
         <a href="https://rcns.vegework.com/" target="_blank" rel="noopener">vegework ログイン</a>
@@ -741,6 +745,14 @@ document.getElementById('pop-close').addEventListener('click', () => pop.classLi
 // お問い合わせフォーム送信
 const GAS_URL = 'https://script.google.com/macros/s/AKfycbxS1hMbuJWwm-0ShzYCUs8BY99HUB5rpEaFunsQifZGSY1bx5phSayqN12s_Yd1UbC8/exec';
 const form = document.getElementById('contact-form');
+// 種別でオンラインデモを選んだら、画面は市場ごとに作り変えることの案内を出す
+const typeSel = form.querySelector('select[name="type"]');
+const demoNote = document.getElementById('demo-note');
+const syncDemoNote = () => { demoNote.hidden = !/オンラインデモ/.test(typeSel.value); };
+typeSel.addEventListener('change', syncDemoNote);
+form.addEventListener('reset', () => setTimeout(syncDemoNote, 0));
+// ?type=demo で開いたら、種別をオンラインデモにしておく
+if (new URLSearchParams(location.search).get('type') === 'demo') { typeSel.value = '画面を見てみたい（オンラインデモ）'; syncDemoNote(); }
 form.addEventListener('submit', async (ev) => {
   ev.preventDefault();
   if (!form.reportValidity()) return;

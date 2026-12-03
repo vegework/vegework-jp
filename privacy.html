@@ -26,11 +26,17 @@ header { position: sticky; top: 0; z-index: 100; background: rgba(253,253,251,.9
 .nav-links { display: flex; gap: 28px; align-items: center; font-size: 14px; font-weight: 500; }
 .nav-links a { color: var(--ink); }
 .nav-links a:hover { color: var(--green); }
-.nav-links .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 700; padding: 12px 28px; border-radius: 6px; transition: background .2s; border: none; font-size: 15px; font-family: var(--sans); line-height: 1.5; }
+.nav-links .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 700; padding: 12px 28px; border-radius: 6px; transition: background .2s; border: none; font-size: 15px; font-family: var(--sans); line-height: 1.8; }
 .nav-links .btn:hover { background: var(--green-dark); color: #fff; }
 .nav-links .btn.ghost { background: transparent; color: var(--green); border: 1.5px solid var(--green); }
 .nav-links .btn.ghost:hover { background: var(--green-pale); }
 .nav-links .login-btn { padding: 11px 20px; }
+@media (max-width: 1100px) and (min-width: 801px) {
+  .nav-links { gap: 18px; }
+  .logo small { display: none; }
+  .nav-links .login-btn { display: none; }
+}
+.nav-links a { white-space: nowrap; }
 @media (max-width: 800px) {
   .nav-links a:not(.btn) { display: none; }
   .nav-links .login-btn { display: none; }
@@ -50,7 +56,7 @@ th { background: var(--green-pale); color: var(--green-dark); white-space: nowra
 .enacted { margin-top: 48px; font-size: 14px; text-align: right; color: var(--ink-soft); }
 /* footer（TOP と共通） */
 footer { background: var(--green-dark); color: #cfe0d5; padding: 48px 0 32px; font-size: 13px; line-height: 1.9; }
-footer p { margin: 0; }
+footer p { margin: 0; color: #cfe0d5; }
 footer a { color: inherit; text-decoration: none; }
 .foot-wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 .foot-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 32px; }

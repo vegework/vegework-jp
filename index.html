@@ -244,6 +244,7 @@ header {
 /* steps */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: step; }
 @media (max-width: 800px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .steps { grid-template-columns: 1fr; } }
 .step { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 24px 20px; position: relative; }
 .step::before { counter-increment: step; content: "0" counter(step); font-family: var(--serif); font-weight: 900; color: var(--green); font-size: 22px; display: block; margin-bottom: 8px; }
 .step h3 { font-size: 15px; margin-bottom: 8px; }
@@ -291,7 +292,8 @@ a.column-card:hover { box-shadow: 0 12px 32px rgba(18,64,42,.12); transform: tra
 .company-table th, .company-table td { text-align: left; padding: 16px 20px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .company-table th { width: 160px; background: var(--green-pale); color: var(--green-dark); font-weight: 700; }
 .exec { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
-@media (max-width: 800px) { .exec { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .exec { grid-template-columns: minmax(0, 1fr); } }
+.exec-card { min-width: 0; overflow-wrap: anywhere; }
 .exec-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 28px; font-size: 14px; }
 .exec-card h3 { font-size: 16px; margin-bottom: 4px; }
 .exec-card .role { font-size: 12px; color: var(--green); font-weight: 700; margin-bottom: 12px; }

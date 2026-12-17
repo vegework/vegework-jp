@@ -219,6 +219,25 @@ footer a { color: inherit; text-decoration: none; }
 .mid-cta .mc-links a:hover { opacity: .85; }
 .g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
 .g-pain b { color: var(--green-dark); }
+
+/* case-box（導入の実績と流れ・2026-12-17） */
+.case-box { margin: 40px 0 24px; padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.case-box .cb-label { font-size: 12px; font-weight: 700; letter-spacing: .15em; color: var(--accent); margin: 0 0 12px; }
+.case-box .cb-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 0 14px; }
+.case-box .cb-stats div { background: var(--green-pale); border-radius: 8px; padding: 12px 6px; text-align: center; }
+.case-box .cb-stats b { display: block; font-family: var(--serif); font-size: clamp(22px, 5vw, 30px); color: var(--green); line-height: 1.2; }
+.case-box .cb-stats span { font-size: 12px; color: var(--ink-soft); }
+.case-box p { margin: 0 0 10px; font-size: 14px; }
+.case-box .cb-head { font-weight: 700; color: var(--green-dark); margin-top: 16px; }
+.case-box .cb-flow { list-style: none; margin: 0 0 6px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: cb; }
+@media (max-width: 640px) { .case-box .cb-flow { grid-template-columns: 1fr 1fr; } }
+.case-box .cb-flow li { margin: 0; border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-size: 12px; line-height: 1.6; color: var(--ink-soft); }
+.case-box .cb-flow li::before { counter-increment: cb; content: "0" counter(cb); display: block; font-size: 11px; font-weight: 700; color: var(--accent); }
+.case-box .cb-flow li b { display: block; font-size: 14px; color: var(--green-dark); }
+.case-box .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.case-box .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.case-box .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.case-box .cb-note { font-size: 12px; color: var(--ink-soft); margin: 10px 0 0; }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -372,6 +391,16 @@ footer a { color: inherit; text-decoration: none; }
 <p>初期費用は0円からです（視察などの実経費・契約期間について条件があります）。月額の利用料は市場の規模やカスタマイズの内容によって異なるため、お問い合わせください。</p>
 </div>
 
+<nav class="col-nav" aria-label="目的から探す" style="margin-top:32px">
+  <h2>目的から探す</h2>
+  <ul>
+    <li><a href="shijou-dx.html"><span class="no">経営者・役員の方へ</span>卸売市場のDXの進め方 ― 費用・期間・補助金と、失敗しない順番</a></li>
+    <li><a href="shijou-tougou-system.html"><span class="no">経営者・役員の方へ</span>市場の統合・再編のときのシステムの寄せ方</a></li>
+    <li><a href="kikan-renkei.html"><span class="no">システム担当の方へ</span>基幹システムとの連携 ― 今の基幹を残したまま入れる形</a></li>
+    <li><a href="okurijou-shikiri-denshika.html"><span class="no">システム担当の方へ</span>送り状・仕切書（仕切票）の電子化</a></li>
+  </ul>
+</nav>
+
 <nav class="fl-more-pages" aria-label="ほかの機能のページ">
 <p class="fl-head">機能ごとに詳しく見る</p>
 <p class="fl-lead">青果卸売市場の業務の流れに沿って、vegework でできることを紹介しています。</p>
@@ -383,6 +412,21 @@ footer a { color: inherit; text-decoration: none; }
 <a class="fl-card" href="chohyo-system.html"><span class="fl-step">STEP 5</span><span class="fl-title">帳票</span><span class="fl-text">分荷票・送り状・販売票・仕切票を入力からそのまま出力</span><span class="fl-more">詳しく見る</span></a>
 </div>
 </nav>
+
+<section class="case-box" aria-label="導入の実績">
+<p class="cb-label">導入の実績</p>
+<div class="cb-stats"><div><b>2</b><span>拠点で稼働</span></div><div><b>約40</b><span>名が利用</span></div><div><b>約1万</b><span>件／月の価格登録</span></div></div>
+<p>青果卸売市場の2つの拠点で、営業担当者・荷受担当・上長が日々の業務に使っています。2つの拠点は、それぞれの設定を持ちながら、共通の仕様の1つの vegework で動いています。</p>
+<p class="cb-head">導入の流れ</p>
+<ol class="cb-flow">
+<li><b>ヒアリング</b>今の業務と困りごとをオンラインで伺います</li>
+<li><b>現場視察</b>市場へ伺い、荷受・分荷の実務を確かめます</li>
+<li><b>カスタマイズ</b>貴社のルールに合わせて設定・開発します</li>
+<li><b>運用開始</b>現場への定着まで伴走します</li>
+</ol>
+<div class="mc-links"><a href="/?type=demo#contact">画面を見てみる（オンラインデモ）</a><a class="sub" href="/#contact">自社の業務に合うか相談する</a></div>
+<p class="cb-note">オンラインデモでは、見本のデータを入れた画面をお見せします。実際の画面と機能は、共通の仕組みをもとに、市場ごとに仕様を固めて変えます。</p>
+</section>
 
 <a class="about" href="/#contact">
 <p>販売管理システムの入れ替えや見直しをご検討中の方は、今の業務の流れを伺ったうえで、貴社に合う進め方をご提案します。資料もお送りします。</p>

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>送り状・仕切書（仕切票）の電子化 ― 青果卸売市場の紙の帳票を、書式を変えずに減らす進め方 | 株式会社ベジワーク</title>
+<meta name="description" content="青果卸売市場の送り状・分荷票・販売票・仕切書（仕切票）などの紙の帳票を、どう電子化するか。手書きと転記をなくす方法、今の書式のままの電子化、PDF での保存、基幹システムとのデータ連携の考え方まで、段階的な進め方をシステム担当の方に向けて解説します。">
+<link rel="canonical" href="https://vegework.jp/okurijou-shikiri-denshika.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社ベジワーク">
+<meta property="og:title" content="送り状・仕切書（仕切票）の電子化 ― 青果卸売市場の紙の帳票を、書式を変えずに減らす進め方 | 株式会社ベジワーク">
+<meta property="og:description" content="青果卸売市場の送り状・分荷票・販売票・仕切書（仕切票）などの紙の帳票を、どう電子化するか。手書きと転記をなくす方法、今の書式のままの電子化、PDF での保存、基幹システムとのデータ連携の考え方まで、段階的な進め方をシステム担当の方に向けて解説します。">
+<meta property="og:url" content="https://vegework.jp/okurijou-shikiri-denshika.html">
+<meta property="og:image" content="https://vegework.jp/assets/img/ogp.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "送り状・仕切書（仕切票）の電子化 ― 青果卸売市場の紙の帳票を、書式を変えずに減らす進め方",
+  "description": "青果卸売市場の送り状・分荷票・販売票・仕切書（仕切票）などの紙の帳票を、どう電子化するか。手書きと転記をなくす方法、今の書式のままの電子化、PDF での保存、基幹システムとのデータ連携の考え方まで、段階的な進め方をシステム担当の方に向けて解説します。",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "author": {
+   "@type": "Organization",
+   "name": "株式会社ベジワーク",
+   "url": "https://vegework.jp/"
+  },
+  "publisher": {
+   "@type": "Organization",
+   "name": "株式会社ベジワーク",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://vegework.jp/assets/img/icon.png"
+   }
+  },
+  "mainEntityOfPage": "https://vegework.jp/okurijou-shikiri-denshika.html",
+  "inLanguage": "ja"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "取引先が紙の帳票を求めている場合は、どうすればよいですか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "紙で渡すのはそのままに、作り方を「入力からそのまま出す」に変えるだけでも、手書きと転記がなくなります。紙を減らすのは、取引先と相談しながら進められます。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "今の帳票の書式のまま出せますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "今お使いの帳票の項目や並びに合わせて作ります。どこまで同じにできるかは、今の帳票を拝見してお答えします。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "移行の間、紙と並べて使えますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "はい。最初は紙と並べて使い、現場と取引先が慣れたところで紙を減らしていけます。"
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "費用はどのくらいかかりますか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "初期費用は0円からです（視察などの実経費・最低契約期間について条件があります）。月額の利用料は、市場の規模やカスタマイズの内容によって異なります。帳票の数や書式の合わせ込みの範囲によっても変わるため、詳しくはお問い合わせください。"
+    }
+   }
+  ]
+ }
+]
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/img/icon.png">
+<style>
+:root { --green: #1a5c3a; --green-dark: #12402a; --green-pale: #eaf2ec; --ink: #1f2a24; --ink-soft: #55635b; --bg: #fdfdfb; --line: #dde4de; --accent: #c8842c; --serif: "Noto Serif JP", serif; --sans: "Noto Sans JP", sans-serif; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.9; word-break: auto-phrase; }
+a { color: inherit; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header { position: sticky; top: 0; z-index: 100; background: rgba(253,253,251,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 68px; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.nav a { text-decoration: none; }
+.logo { display: flex; align-items: center; gap: 12px; }
+.logo img { height: 34px; width: auto; }
+.logo small { font-family: var(--sans); font-size: 11px; font-weight: 500; color: var(--ink-soft); letter-spacing: .06em; }
+@media (max-width: 640px) { .logo small { display: none; } }
+/* ヘッダーのメニュー（TOP と共通） */
+.nav-links { display: flex; gap: 28px; align-items: center; font-size: 14px; font-weight: 500; }
+.nav-links a { color: var(--ink); }
+.nav-links a:hover { color: var(--green); }
+.nav-links .btn { display: inline-block; background: var(--green); color: #fff; font-weight: 700; padding: 12px 28px; border-radius: 6px; transition: background .2s; border: none; font-size: 15px; font-family: var(--sans); line-height: 1.8; }
+.nav-links .btn:hover { background: var(--green-dark); color: #fff; }
+.nav-links .btn.ghost { background: transparent; color: var(--green); border: 1.5px solid var(--green); }
+.nav-links .btn.ghost:hover { background: var(--green-pale); }
+.nav-links .login-btn { padding: 11px 20px; }
+@media (max-width: 1100px) and (min-width: 801px) {
+  .nav-links { gap: 18px; }
+  .logo small { display: none; }
+  .nav-links .login-btn { display: none; }
+}
+.nav-links a { white-space: nowrap; }
+@media (max-width: 800px) {
+  .nav-links a:not(.btn) { display: none; }
+  .nav-links .login-btn { display: none; }
+  .nav-links .btn { padding: 10px 22px; font-size: 14px; white-space: nowrap; }
+}
+main.wrap { padding-top: 64px; padding-bottom: 96px; }
+.col-label { font-size: 13px; letter-spacing: .25em; color: var(--green); font-weight: 700; margin-bottom: 12px; }
+h1 { font-family: var(--serif); font-size: clamp(24px, 4.2vw, 34px); font-weight: 900; line-height: 1.5; }
+.subtitle { font-family: var(--serif); font-size: clamp(16px, 2.6vw, 20px); font-weight: 700; color: var(--green-dark); margin-top: 8px; }
+.meta { margin: 24px 0 40px; padding-bottom: 24px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+.lead { background: var(--green-pale); border-left: 4px solid var(--green); padding: 20px 24px; margin-bottom: 40px; }
+.lead p { margin: 0; font-weight: 500; }
+h2 { font-family: var(--serif); font-size: clamp(19px, 3vw, 23px); font-weight: 700; color: var(--green-dark); line-height: 1.6; margin: 56px 0 16px; }
+h2 .no { color: var(--accent); margin-right: 8px; }
+p, li, td, th { font-size: 15px; }
+p { margin-bottom: 18px; }
+ul, ol { margin: 0 0 18px 1.4em; }
+li { margin-bottom: 8px; }
+strong { color: var(--green-dark); }
+article li a, article p a { color: var(--green); font-weight: 700; }
+.table-wrap { overflow-x: auto; margin: 8px 0 24px; }
+table { width: 100%; min-width: 520px; border-collapse: collapse; }
+th, td { border: 1px solid var(--line); padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: var(--green-pale); color: var(--green-dark); white-space: nowrap; }
+td:first-child { white-space: nowrap; }
+.sign { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); text-align: right; font-size: 14px; color: var(--ink-soft); }
+.about { display: block; margin-top: 32px; background: var(--green-pale); border: 1.5px solid var(--green); border-radius: 10px; padding: 22px 24px; font-size: 14px; color: inherit; text-decoration: none; box-shadow: 0 2px 8px rgba(18,64,42,.08); cursor: pointer; transition: box-shadow .2s, transform .2s; }
+.about:hover { box-shadow: 0 10px 28px rgba(18,64,42,.16); transform: translateY(-2px); }
+.about p { font-size: 14px; margin: 0; }
+.about .about-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 10px 22px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; white-space: nowrap; transition: background .2s; }
+.about .about-btn::after { content: "→"; transition: transform .2s; }
+.about:hover .about-btn { background: var(--green-dark); }
+.about:hover .about-btn::after { transform: translateX(4px); }
+@media (max-width: 400px) { .about .about-btn { white-space: normal; } }
+.col-nav { margin-top: 48px; }
+.col-nav h2 { margin: 0 0 16px; font-size: 18px; }
+.col-nav ul { list-style: none; margin: 0; border-top: 1px solid var(--line); }
+.col-nav li { margin: 0; border-bottom: 1px solid var(--line); }
+.col-nav a, .col-nav .current { display: block; padding: 14px 4px; font-size: 14px; text-decoration: none; }
+.col-nav a:hover { color: var(--green); background: var(--green-pale); }
+.col-nav .no { display: block; font-size: 11px; font-weight: 700; letter-spacing: .15em; color: var(--accent); }
+.col-nav .current { color: var(--ink-soft); }
+.col-nav .current .here { font-size: 11px; font-weight: 700; color: var(--green); margin-left: 8px; }
+ol.flow { counter-reset: none; }
+.faq h3 { font-size: 16px; font-weight: 700; color: var(--green-dark); margin: 28px 0 8px; }
+/* footer（TOP と共通） */
+footer { background: var(--green-dark); color: #cfe0d5; padding: 48px 0 32px; font-size: 13px; line-height: 1.9; }
+footer p { margin: 0; color: #cfe0d5; }
+footer a { color: inherit; text-decoration: none; }
+.foot-wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.foot-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 32px; }
+.foot-logo { font-family: var(--serif); font-weight: 900; font-size: 20px; color: #fff; display: flex; align-items: center; gap: 10px; margin-bottom: 8px !important; }
+.foot-logo img { height: 26px; width: auto; }
+.foot-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.foot-links a:hover { color: #fff; }
+.ai-credit { text-align: center; font-size: 12px; opacity: .8; margin-bottom: 20px !important; line-height: 1.9; }
+.copy { text-align: center; opacity: .85; font-size: 12px; }
+/* ほかの機能のページへのボックス（トップの「機能ごとに詳しく見る」と同じ見た目・2026-11-03） */
+.fl-more-pages { margin-top: 56px; }
+.fl-more-pages .fl-head { font-family: var(--serif); font-size: clamp(17px, 2.6vw, 20px); font-weight: 700; color: var(--green-dark); text-align: center; margin: 0 0 6px; }
+.fl-more-pages .fl-lead { text-align: center; font-size: 13px; color: var(--ink-soft); margin: 0 0 20px; }
+.fl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+@media (max-width: 720px) { .fl-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .fl-grid { grid-template-columns: 1fr; } }
+.fl-card { display: flex; flex-direction: column; gap: 6px; padding: 18px 18px; background: #fff; border: 1.5px solid var(--line); border-radius: 10px; box-shadow: 0 2px 8px rgba(18,64,42,.08); color: inherit; text-decoration: none; cursor: pointer; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.fl-card:hover { border-color: var(--green); box-shadow: 0 10px 28px rgba(18,64,42,.16); transform: translateY(-3px); }
+.fl-card .fl-step { font-size: 11px; font-weight: 700; letter-spacing: .12em; color: var(--accent); }
+.fl-card .fl-title { font-weight: 700; font-size: 15px; color: var(--green-dark); }
+.fl-card .fl-text { font-size: 12.5px; color: var(--ink-soft); line-height: 1.7; margin-bottom: 12px; }
+.fl-card .fl-more { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 999px; background: var(--green); color: #fff; font-size: 12.5px; font-weight: 700; transition: background .2s; }
+.fl-card .fl-more::after { content: "→"; transition: transform .2s; }
+.fl-card:hover .fl-more { background: var(--green-dark); }
+.fl-card:hover .fl-more::after { transform: translateX(4px); }
+.fl-card.guide { background: var(--green-pale); border-color: var(--green); }
+
+/* mid-cta（本文の途中の相談の案内・2026-12-17） */
+.mid-cta { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; background: var(--green-pale); }
+.mid-cta p { margin: 0; }
+.mid-cta p + p { margin-top: 8px; }
+.mid-cta .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mid-cta .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.mid-cta .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.mid-cta .mc-links a:hover { opacity: .85; }
+.g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+.g-pain b { color: var(--green-dark); }
+
+/* case-box（導入の実績と流れ・2026-12-17） */
+.case-box { margin: 40px 0 24px; padding: 24px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.case-box .cb-label { font-size: 12px; font-weight: 700; letter-spacing: .15em; color: var(--accent); margin: 0 0 12px; }
+.case-box .cb-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 0 14px; }
+.case-box .cb-stats div { background: var(--green-pale); border-radius: 8px; padding: 12px 6px; text-align: center; }
+.case-box .cb-stats b { display: block; font-family: var(--serif); font-size: clamp(22px, 5vw, 30px); color: var(--green); line-height: 1.2; }
+.case-box .cb-stats span { font-size: 12px; color: var(--ink-soft); }
+.case-box p { margin: 0 0 10px; font-size: 14px; }
+.case-box .cb-head { font-weight: 700; color: var(--green-dark); margin-top: 16px; }
+.case-box .cb-flow { list-style: none; margin: 0 0 6px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: cb; }
+@media (max-width: 640px) { .case-box .cb-flow { grid-template-columns: 1fr 1fr; } }
+.case-box .cb-flow li { margin: 0; border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-size: 12px; line-height: 1.6; color: var(--ink-soft); }
+.case-box .cb-flow li::before { counter-increment: cb; content: "0" counter(cb); display: block; font-size: 11px; font-weight: 700; color: var(--accent); }
+.case-box .cb-flow li b { display: block; font-size: 14px; color: var(--green-dark); }
+.case-box .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.case-box .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.case-box .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.case-box .cb-note { font-size: 12px; color: var(--ink-soft); margin: 10px 0 0; }
+</style>
+<script src="/assets/js/entry.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="/"><img src="assets/img/logo.svg" alt="vegework" width="732" height="183"><small>株式会社ベジワーク</small></a>
+    <nav class="nav-links">
+      <a href="/#problem">課題と解決</a>
+      <a href="/#custom">カスタマイズSaaS</a>
+      <a href="/#price">料金</a>
+      <a href="/#column">コラム</a>
+      <a href="/#company">会社情報</a>
+      <a href="/#contact" class="btn">お問い合わせ</a>
+      <a href="https://rcns.vegework.com/" target="_blank" rel="noopener" class="btn ghost login-btn">ログイン</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article>
+<p class="col-label">GUIDE｜システム担当の方へ</p>
+<h1>送り状・仕切書の電子化</h1>
+<p class="subtitle">― 紙の帳票を、書式を変えずに減らす進め方</p>
+<p class="meta"><time datetime="2026-12-17">2026.12.17</time>　株式会社ベジワーク</p>
+
+<div class="lead">
+<p>青果卸売市場では、送り状・分荷票・販売票・仕切書（仕切票）など、毎日多くの紙の帳票が動いています。電子化というと「紙をなくすこと」と考えがちですが、まず効くのは「同じ内容を手で書き写さないこと」です。本ページでは、紙の帳票を段階的に減らす進め方を整理します。</p>
+</div>
+
+<h2><span class="no">01</span>青果卸売市場の主な帳票</h2>
+<p>青果卸売市場では、毎日多くの帳票が動いています。呼び方や書式は市場によって違いますが、主なものは次のとおりです。</p>
+<div class="table-wrap">
+<table>
+<tr><th>帳票</th><th>誰から誰へ</th><th>主な中身</th></tr>
+<tr><th>送り状（産地から）</th><td>産地・荷主 → 卸</td><td>届いた荷の品目・等階級・数量</td></tr>
+<tr><th>分荷票</th><td>卸の社内</td><td>どの荷を、どの買人へ、いくつ回すか</td></tr>
+<tr><th>送り状（買人へ）</th><td>卸 → 買人</td><td>買人ごとの品目・数量</td></tr>
+<tr><th>現場用販売票</th><td>卸 → 買人（現場）</td><td>現場で販売する買人向けの、買人・等階級ごとの票</td></tr>
+<tr><th>販売票</th><td>卸 → 買人</td><td>売れた数量と売値</td></tr>
+<tr><th>仕切書（仕切票）</th><td>卸 → 荷主</td><td>売れた数量・仕切値・手数料・控除・支払う金額</td></tr>
+</table>
+</div>
+<p>帳票の言葉の意味は「<a href="seika-shijou-yougo.html">青果市場の用語集</a>」で紹介しています。</p>
+
+<h2><span class="no">02</span>紙の帳票で起きていること</h2>
+<ul>
+<li><strong>同じ内容を何度も書き写す。</strong>分荷の内容を紙に書き、それを見ながら送り状を書き、さらに経理が基幹へ打ち直す――。書き写すたびに、手間と誤りが生まれます。</li>
+<li><strong>出し忘れや二重の発行が起きる。</strong>どの帳票を出したかを紙で管理していると、出し忘れや同じ帳票の二重発行が起きがちです。</li>
+<li><strong>一部だけの出し直しに手間がかかる。</strong>特定の買人や荷口の分だけ出し直したいときに、全部を出し直すことになりがちです。</li>
+<li><strong>保管と探す手間がかかる。</strong>紙の控えを保管し、問い合わせのたびに探す手間がかかります。</li>
+</ul>
+
+<h2><span class="no">03</span>電子化の3つの段階</h2>
+<p>電子化というと「紙をなくすこと」と考えがちですが、まず効くのは「同じ内容を手で書き写さないこと」です。次の3つの段階で進めます。</p>
+<ol class="flow">
+<li><strong>入力から帳票を出す</strong>：紙で渡すのは同じでも、分荷や価格登録で入れた内容からそのまま帳票を出せば、手書きと転記がなくなります。いちばん早く効果が出る段階です。</li>
+<li><strong>PDF で保存する</strong>：印刷のほか PDF で保存しておけば、控えを探す手間が減ります。</li>
+<li><strong>データで受け渡す</strong>：産地からの出荷データを取り込み、確定した取引を基幹へデータで渡す段階です（基幹へ渡す連携は順次対応。<a href="kikan-renkei.html">基幹システムとの連携</a>）。取引先とのやり取りは相手の仕組みにもよるため、できるところから進めます。</li>
+</ol>
+
+<h2><span class="no">04</span>書式を変えずに電子化する</h2>
+<p>帳票の項目や並びは、取引先が慣れているものです。電子化を機に書式を大きく変えると、取引先からの問い合わせが増え、かえって電子化が進まなくなります。</p>
+<p>vegework では、今お使いの帳票の項目や並びに合わせて帳票を作ります（合わせ込みの範囲は、カスタマイズとしてご相談します）。たとえば仕切票の等階級は、基幹のマスタの並び順に合わせて印字するため、経理が基幹へ入力するときの読み替えが要りません。</p>
+
+<h2><span class="no">05</span>vegework でできること</h2>
+<ul>
+<li><strong>分荷票。</strong>品目ごとに、その日の分荷を荷口ごとにまとめて出せます。出す荷口を選んだり、入荷の分と在庫の分を分けて出したりできます。</li>
+<li><strong>送り状。</strong>買人ごとに1枚の送り状を出せます。出す買人は一覧で選べ、選んだ買人は、次に開いたときも選ばれたままです。</li>
+<li><strong>現場用販売票。</strong>現場で販売する買人向けに、買人と等階級ごとに1枚ずつ出せます。</li>
+<li><strong>販売票・仕切票。</strong>承認が終わった取引から出せます。まだ出していない件数が画面に表示されるので、出し忘れに気づけます。まとめて印刷でき、再印刷もできます。</li>
+<li><strong>PDF でも保存。</strong>どの帳票も、印刷のほか PDF で保存できます。</li>
+<li><strong>出荷データの取り込み。</strong>産地からの出荷データを取り込んで、入荷を作れます（取り込み元は市場によって異なります）。</li>
+</ul>
+<p>帳票ごとの詳しい内容は「<a href="chohyo-system.html">青果市場の帳票システム</a>」のページで紹介しています。</p>
+
+</div>
+
+<section class="case-box" aria-label="導入の実績">
+<p class="cb-label">導入の実績</p>
+<div class="cb-stats"><div><b>2</b><span>拠点で稼働</span></div><div><b>約40</b><span>名が利用</span></div><div><b>約1万</b><span>件／月の価格登録</span></div></div>
+<p>青果卸売市場の2つの拠点で、営業担当者・荷受担当・上長が日々の業務に使っています。2つの拠点は、それぞれの設定を持ちながら、共通の仕様の1つの vegework で動いています。</p>
+<p class="cb-head">導入の流れ</p>
+<ol class="cb-flow">
+<li><b>ヒアリング</b>今の業務と困りごとをオンラインで伺います</li>
+<li><b>現場視察</b>市場へ伺い、荷受・分荷の実務を確かめます</li>
+<li><b>カスタマイズ</b>貴社のルールに合わせて設定・開発します</li>
+<li><b>運用開始</b>現場への定着まで伴走します</li>
+</ol>
+<div class="mc-links"><a href="/?type=demo#contact">画面を見てみる（オンラインデモ）</a><a class="sub" href="/#contact">自社の業務に合うか相談する</a></div>
+<p class="cb-note">オンラインデモでは、見本のデータを入れた画面をお見せします。実際の画面と機能は、共通の仕組みをもとに、市場ごとに仕様を固めて変えます。</p>
+</section>
+
+<h2><span class="no">06</span>よくある質問</h2>
+<div class="faq">
+<h3>Q. 取引先が紙の帳票を求めている場合は、どうすればよいですか？</h3>
+<p>紙で渡すのはそのままに、作り方を「入力からそのまま出す」に変えるだけでも、手書きと転記がなくなります。紙を減らすのは、取引先と相談しながら進められます。</p>
+<h3>Q. 今の帳票の書式のまま出せますか？</h3>
+<p>今お使いの帳票の項目や並びに合わせて作ります。どこまで同じにできるかは、今の帳票を拝見してお答えします。</p>
+<h3>Q. 移行の間、紙と並べて使えますか？</h3>
+<p>はい。最初は紙と並べて使い、現場と取引先が慣れたところで紙を減らしていけます。</p>
+<h3>Q. 費用はどのくらいかかりますか？</h3>
+<p>初期費用は0円からです（視察などの実経費・最低契約期間について条件があります）。月額の利用料は、市場の規模やカスタマイズの内容によって異なります。帳票の数や書式の合わせ込みの範囲によっても変わるため、詳しくはお問い合わせください。</p>
+</div>
+
+<a class="about" href="/#contact">
+<p>今の帳票の書式のまま電子化できるか、お使いの帳票を拝見してお答えします。資料もお送りします。</p>
+<span class="about-btn">自社の業務に合うか相談する</span>
+</a>
+</article>
+
+<nav class="col-nav" aria-label="青果市場のシステムのガイド">
+  <h2>青果市場のシステムのガイド</h2>
+  <ul>
+    <li><a href="seika-shijou-system.html"><span class="no">青果市場システムの基本</span>青果市場システムとは？ 販売管理システム・営業管理システムの違いと選び方</a></li>
+    <li><a href="shijou-dx.html"><span class="no">経営者・役員の方へ</span>卸売市場のDXの進め方 ― 費用・期間・補助金と、失敗しない順番</a></li>
+    <li><a href="shijou-tougou-system.html"><span class="no">経営者・役員の方へ</span>市場の統合・再編のときのシステムの寄せ方</a></li>
+    <li><a href="kikan-renkei.html"><span class="no">システム担当の方へ</span>基幹システムとの連携 ― 今の基幹を残したまま入れる形</a></li>
+    <li><span class="current"><span class="no">システム担当の方へ</span>送り状・仕切書（仕切票）の電子化 ― 紙の帳票を書式を変えずに減らす<span class="here">このページ</span></span></li>
+    <li><a href="seika-shijou-yougo.html"><span class="no">用語</span>青果市場の用語集</a></li>
+  </ul>
+</nav>
+</main>
+
+<footer>
+  <div class="foot-wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-logo"><img src="assets/img/icon.png" alt="" width="380" height="366">vegework</p>
+        <p>株式会社ベジワーク<br>〒105-0013 東京都港区浜松町2丁目7-15 浜松町三電舎ビル 901号室</p>
+      </div>
+      <nav class="foot-links">
+        <a href="/">TOP</a>
+        <a href="terms.html">利用規約</a>
+        <a href="seika-shijou-system.html">青果市場システムとは</a>
+        <a href="seika-shijou-yougo.html">青果市場の用語集</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="/#contact">お問い合わせ</a>
+        <a href="https://rcns.vegework.com/" target="_blank" rel="noopener">vegework ログイン</a>
+      </nav>
+    </div>
+    <p class="ai-credit">このWebサイトは、デザイン・画像生成・コーディングまで、すべてAIを活用して自社で制作しました。<br>vegework の開発にも、AIエージェントをフル活用しています。</p>
+    <p class="copy">© 2026 vegework inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>

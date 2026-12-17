@@ -321,6 +321,13 @@ footer a { color: inherit; text-decoration: none; }
 .case-box .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
 .case-box .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
 .case-box .cb-note { font-size: 12px; color: var(--ink-soft); margin: 10px 0 0; }
+
+/* フッターの3列（2026-12-17） */
+.foot-cols { display: grid; grid-template-columns: repeat(3, auto); gap: 16px 48px; }
+@media (max-width: 640px) { .foot-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; min-width: 0; width: 100%; } }
+.foot-col { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow-wrap: anywhere; }
+.foot-col a:hover { color: #fff; }
+.foot-head { font-size: 12px; font-weight: 700; letter-spacing: .1em; color: #fff; margin-bottom: 4px; }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -461,14 +468,34 @@ footer a { color: inherit; text-decoration: none; }
         <p class="foot-logo"><img src="assets/img/icon.png" alt="" width="380" height="366">vegework</p>
         <p>株式会社ベジワーク<br>〒105-0013 東京都港区浜松町2丁目7-15 浜松町三電舎ビル 901号室</p>
       </div>
-      <nav class="foot-links">
-        <a href="/">TOP</a>
-        <a href="terms.html">利用規約</a>
-        <a href="seika-shijou-system.html">青果市場システムとは</a>
-        <a href="seika-shijou-yougo.html">青果市場の用語集</a>
-        <a href="privacy.html">プライバシーポリシー</a>
-        <a href="/#contact">お問い合わせ</a>
-        <a href="https://rcns.vegework.com/" target="_blank" rel="noopener">vegework ログイン</a>
+      <nav class="foot-cols" aria-label="サイトの案内">
+        <div class="foot-col">
+          <p class="foot-head">機能</p>
+          <a href="niuke-system.html">荷受（入荷）</a>
+          <a href="bunka-system.html">分荷</a>
+          <a href="kakaku-system.html">価格登録・承認</a>
+          <a href="shikiri-system.html">仕切</a>
+          <a href="chohyo-system.html">帳票</a>
+        </div>
+        <div class="foot-col">
+          <p class="foot-head">ガイド</p>
+          <a href="seika-shijou-system.html">青果市場システムとは</a>
+          <a href="shijou-dx.html">卸売市場のDXの進め方</a>
+          <a href="shijou-tougou-system.html">統合・再編のときのシステム</a>
+          <a href="kikan-renkei.html">基幹システムとの連携</a>
+          <a href="okurijou-shikiri-denshika.html">送り状・仕切書の電子化</a>
+          <a href="seika-shijou-yougo.html">青果市場の用語集</a>
+        </div>
+        <div class="foot-col">
+          <p class="foot-head">会社</p>
+          <a href="/">TOP</a>
+          <a href="/#company">会社情報</a>
+          <a href="/#column">コラム</a>
+          <a href="/#contact">お問い合わせ</a>
+          <a href="terms.html">利用規約</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+          <a href="https://rcns.vegework.com/" target="_blank" rel="noopener">vegework ログイン</a>
+        </div>
       </nav>
     </div>
     <p class="ai-credit">このWebサイトは、デザイン・画像生成・コーディングまで、すべてAIを活用して自社で制作しました。<br>vegework の開発にも、AIエージェントをフル活用しています。</p>

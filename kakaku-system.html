@@ -187,6 +187,17 @@ footer a { color: inherit; text-decoration: none; }
 .fl-card:hover .fl-more { background: var(--green-dark); }
 .fl-card:hover .fl-more::after { transform: translateX(4px); }
 .fl-card.guide { background: var(--green-pale); border-color: var(--green); }
+
+/* mid-cta（本文の途中の相談の案内・2026-12-17） */
+.mid-cta { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; background: var(--green-pale); }
+.mid-cta p { margin: 0; }
+.mid-cta p + p { margin-top: 8px; }
+.mid-cta .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mid-cta .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.mid-cta .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.mid-cta .mc-links a:hover { opacity: .85; }
+.g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+.g-pain b { color: var(--green-dark); }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -267,6 +278,11 @@ footer a { color: inherit; text-decoration: none; }
 <p>売値を空欄のまま確定すると、承認後に販売保留として残ります。売値が決まったときに入れて確定でき、一部の買人の分だけ先に確定することもできます。</p>
 <h3>Q. 参考価格はどのように計算していますか？</h3>
 <p>同じ買人・同じ品目・同じ等階級の直近の販売実績をもとに、入力中の仕切値に過去の売値と仕切値の割合を掛けて計算します。仕切値と経費から計算した損益分岐を下回らないよう、自動で引き上げます。</p>
+</div>
+
+<div class="mid-cta">
+<p><strong>今お使いの販売管理システムは、そのままで使えます。</strong></p>
+<p>vegework は、経理が使う青果の販売管理システムの前段で、営業担当者が使う営業管理システムです。入れ替えるか、並べて使うかの考え方は「<a href="seika-shijou-system.html#kumiawase">青果の販売管理システムとの組み合わせ方</a>」で紹介しています。</p>
 </div>
 
 <nav class="fl-more-pages" aria-label="ほかの機能のページ">

@@ -22,7 +22,7 @@
   "headline": "青果市場システムとは？ 青果卸の販売管理システム・営業管理システムの違いと選び方",
   "description": "青果市場システムとは、青果卸売市場の荷受・分荷・価格登録・仕切・請求を支える仕組みの総称です。青果卸の販売管理システムで扱うことと、営業担当者が日々の分荷や価格形成に使う営業管理システムの違い、組み合わせ方、選び方のポイントを解説します。",
   "datePublished": "2026-10-30",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-17",
   "image": "https://vegework.jp/assets/img/ogp.jpg",
   "mainEntityOfPage": "https://vegework.jp/seika-shijou-system.html",
   "author": {
@@ -42,6 +42,14 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "販売管理システムの入れ替えを検討しています。まず何から相談すればよいですか？",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "今の業務の流れ（荷受から仕切まで）と、困っているところを伺うことから始めます。販売管理システムを入れ替えるか、残したまま前段の現場の入力を変えるかは、そのうえで一緒に考えます。導入先の画面をオンラインでお見せすることもできます。"
+    }
+   },
    {
     "@type": "Question",
     "name": "青果の販売管理システムを探しています。vegework は販売管理システムですか？",
@@ -200,6 +208,17 @@ footer a { color: inherit; text-decoration: none; }
 .fl-card:hover .fl-more { background: var(--green-dark); }
 .fl-card:hover .fl-more::after { transform: translateX(4px); }
 .fl-card.guide { background: var(--green-pale); border-color: var(--green); }
+
+/* mid-cta（本文の途中の相談の案内・2026-12-17） */
+.mid-cta { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; background: var(--green-pale); }
+.mid-cta p { margin: 0; }
+.mid-cta p + p { margin-top: 8px; }
+.mid-cta .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mid-cta .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.mid-cta .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.mid-cta .mc-links a:hover { opacity: .85; }
+.g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+.g-pain b { color: var(--green-dark); }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -225,7 +244,7 @@ footer a { color: inherit; text-decoration: none; }
 <p class="col-label">GUIDE</p>
 <h1>青果市場システムとは？</h1>
 <p class="subtitle">― 青果卸の販売管理システム・営業管理システムの違いと選び方</p>
-<p class="meta"><time datetime="2026-10-30">2026.10.30</time>（更新 <time datetime="2026-12-03">2026.12.03</time>）　株式会社ベジワーク</p>
+<p class="meta"><time datetime="2026-10-30">2026.10.30</time>（更新 <time datetime="2026-12-17">2026.12.17</time>）　株式会社ベジワーク</p>
 
 <div class="lead">
 <p>青果市場システムとは、青果卸売市場で産地から届いた青果を受け入れ、買人へ分け、価格を決め、産地への支払い（仕切）や請求までを支える仕組みの総称です。大きく分けると、経理が売上や精算に使う「販売管理システム」と、営業担当者が日々の分荷や価格形成に使う「営業管理システム」があります。本ページでは、青果卸売市場の業務の流れから、システムの種類、選び方のポイントまでを整理します。</p>
@@ -271,7 +290,31 @@ footer a { color: inherit; text-decoration: none; }
 <p>販売管理システムは、取引が終わったあとの「お金の確定と記録」が得意です。一方で、その前の荷受・分荷・価格形成は、営業担当者が早朝の短い時間に進める業務で、紙の伝票や Excel に残りがちです。ここで書いた内容を経理が販売管理システムへ打ち直すと、時間がかかるうえに間違いも起きます。</p>
 <p>そのため、販売管理システムを入れ替えるのではなく、<strong>営業担当者が使う営業管理システムを前段に置き、販売管理システムへデータでつなぐ</strong>という組み合わせ方があります。ベジワークの「vegework」は、この営業管理システムにあたります。</p>
 
-<h2><span class="no">05</span>営業管理システムの主な機能</h2>
+<h2 id="kumiawase"><span class="no">05</span>販売管理システムは入れ替える？ 並べて使う？</h2>
+<p>販売管理システムの老朽化や保守の終了をきっかけに、システムの見直しを始める青果卸売市場は少なくありません。そのとき、考え方は大きく二つあります。</p>
+<div class="table-wrap">
+<table>
+<tr><th></th><th>販売管理システムをまるごと入れ替える</th><th>今の販売管理システムを残し、営業管理システムを前段に足す</th></tr>
+<tr><th>変わる範囲</th><td>経理の業務も現場の業務も、一度に変わります</td><td>まず現場の入力（荷受・分荷・価格登録）だけが変わり、経理の画面はそのままです</td></tr>
+<tr><th>現場の負担</th><td>切り替えの日に向けて、全員の準備が必要です</td><td>業務ごとに、紙や Excel と並べながら少しずつ移せます</td></tr>
+<tr><th>費用の形</th><td>大きな初期投資になりやすい</td><td>足した部分だけの費用で始められます（vegework は初期費用0円から・月額）</td></tr>
+<tr><th>向いている場合</th><td>販売管理システム自体の保守が続けられない</td><td>経理の仕組みは回っているが、現場の紙・Excel・打ち直しが重い</td></tr>
+</table>
+</div>
+<p>どちらがよいかは市場ごとに違います。ただ、困りごとの多くが「現場で書いたものを経理が打ち直す」ところにあるなら、販売管理システムを入れ替えなくても、前段を変えるだけで解決できることがあります。</p>
+<p>今の販売管理システムと並べて使うときは、次の順に進めます。</p>
+<ol class="flow">
+<li><strong>今の業務と帳票を確かめる</strong>：荷受から仕切までの順番、紙の伝票や帳票の形、販売管理システムへ何をどう入れているかを洗い出します。</li>
+<li><strong>現場の入力を営業管理システムへ移す</strong>：荷受・分荷・価格登録を画面で入れ、分荷票や送り状を出します。最初は紙と並べて使い、慣れてから紙を減らします。</li>
+<li><strong>販売管理システムへデータでつなぐ</strong>：営業管理システムで確定した内容を、販売管理システムへデータで渡し、経理の打ち直しをなくします。</li>
+</ol>
+<div class="mid-cta">
+<p><strong>今の販売管理システムを残したまま、どこまで変えられるか。</strong></p>
+<p>貴社の業務の流れと、今お使いの販売管理システムを伺ったうえでお答えします。導入先の画面をオンラインでお見せすることもできます（実際の画面は、市場ごとに仕様を固めて作り変えます）。</p>
+<div class="mc-links"><a href="/?type=demo#contact">画面を見てみる（オンラインデモ）</a><a class="sub" href="/#contact">自社の業務に合うか相談する</a></div>
+</div>
+
+<h2><span class="no">06</span>営業管理システムの主な機能</h2>
 <p>営業管理システムには、次のような機能があります。ここでは、ベジワークの営業管理システム「vegework」を例に紹介します。</p>
 <ul>
 <li><strong><a href="niuke-system.html">荷受</a></strong>：品目・産地・等階級・入数・量目などを入荷として登録します。紙や Excel で受け取っていた情報を、画面でそのまま扱えます。</li>
@@ -282,7 +325,7 @@ footer a { color: inherit; text-decoration: none; }
 <li><strong>利益の見える化</strong>：取引ごとの売上・利益を確認でき、担当者が日次・週次で自分の数字を振り返れます。</li>
 </ul>
 
-<h2><span class="no">06</span>青果市場システムの選び方のポイント</h2>
+<h2><span class="no">07</span>青果市場システムの選び方のポイント</h2>
 <ol>
 <li><strong>市場ごとのやり方に合わせられるか</strong>：業務の順番や分荷指示の方法は市場ごとに違います。「システムに業務を合わせる」ことが前提の製品では、現場に定着しにくくなります。</li>
 <li><strong>現場が毎日使える画面か</strong>：早朝の限られた時間に使うものです。入力の手数が少なく、迷わず使えるかを確かめましょう。</li>
@@ -290,8 +333,19 @@ footer a { color: inherit; text-decoration: none; }
 <li><strong>紙や Excel から段階的に移行できるか</strong>：一度にすべてを切り替えるのではなく、業務ごとに少しずつ移せると、現場の負担が小さくなります。</li>
 <li><strong>費用の形</strong>：大きな初期投資が必要か、月額で利用できるか。カスタマイズにかかる費用も含めて比べましょう。</li>
 </ol>
+<p>見積りや説明を受けるときは、次のような点を確かめておくと、比べやすくなります。</p>
+<div class="table-wrap">
+<table>
+<tr><th>確かめること</th><th>聞いてみたいことの例</th></tr>
+<tr><th>業務への合わせ方</th><td>入荷の前に分荷する／後に分荷する、のどちらにも合わせられますか。分荷票や仕切票の形を今のままにできますか。</td></tr>
+<tr><th>現場の画面</th><td>早朝の現場で、キーボードだけで入力を進められますか。導入先の画面を見せてもらえますか。</td></tr>
+<tr><th>販売管理システムとの連携</th><td>今の販売管理システムへ、どの業務のデータを、どんな形で渡せますか。打ち直しはどこまで減りますか。</td></tr>
+<tr><th>移行の進め方</th><td>業務ごとに段階的に移せますか。紙と並べて使う期間はどう進めますか。</td></tr>
+<tr><th>費用と変更</th><td>初期費用と月額はいくらですか。市場のやり方が変わったとき、画面や帳票の変更はどう頼めますか。</td></tr>
+</table>
+</div>
 
-<h2><span class="no">07</span>vegework の場合</h2>
+<h2><span class="no">08</span>vegework の場合</h2>
 <p>ベジワークの「vegework」は、青果卸売市場向けの営業管理システムです。</p>
 <ul>
 <li><strong>市場ごとのルールに合わせて作るカスタマイズSaaS</strong>：ヒアリングと現場視察で業務を理解したうえで、貴社の業務の流れに合わせて設定・開発します。AIエージェントを活用した開発体制で、個別のカスタマイズを短期間・低コストで提供します。</li>
@@ -300,12 +354,14 @@ footer a { color: inherit; text-decoration: none; }
 <li><strong>導入先</strong>：株式会社R&amp;Cながの青果（上田本社）、ぐんま県央青果株式会社（高崎市場）で利用されています。</li>
 </ul>
 
-<h2><span class="no">08</span>よくある質問</h2>
+<h2><span class="no">09</span>よくある質問</h2>
 <div class="faq">
 <h3>Q. 販売管理システムと営業管理システムは、何が違いますか？</h3>
 <p>販売管理システムは、経理が売上・仕切・精算・請求などのお金の確定と記録に使う仕組みです。営業管理システムは、営業担当者が日々の分荷や価格形成に使う仕組みです。営業管理システムで現場の判断を記録し、その結果を販売管理システムへつなぐ、という関係にあります。</p>
 <h3>Q. 青果の販売管理システムを探しています。vegework は販売管理システムですか？</h3>
 <p>vegework は、営業担当者が荷受・分荷・価格形成に使う営業管理システムです。売上・仕切・請求の確定と記録は、今お使いの販売管理システムで続けていただき、vegework で入力した内容をデータでつなぐ形を基本にしています。販売管理システムの見直しとあわせたご相談も承っています。</p>
+<h3>Q. 販売管理システムの入れ替えを検討しています。まず何から相談すればよいですか？</h3>
+<p>今の業務の流れ（荷受から仕切まで）と、困っているところを伺うことから始めます。販売管理システムを入れ替えるか、残したまま前段の現場の入力を変えるかは、そのうえで一緒に考えます。導入先の画面をオンラインでお見せすることもできます。</p>
 <h3>Q. 今使っている販売管理システムを入れ替える必要はありますか？</h3>
 <p>いいえ。vegework は販売管理システムを置き換えるものではなく、その前段で営業担当者が使う仕組みです。販売管理システムとのデータ連携には順次対応しています。</p>
 <h3>Q. 市場独自のやり方に合わせられますか？</h3>
@@ -329,8 +385,8 @@ footer a { color: inherit; text-decoration: none; }
 </nav>
 
 <a class="about" href="/#contact">
-<p>青果市場システムの導入や見直しをご検討中の方は、お気軽にご相談ください。資料のご請求も承っています。</p>
-<span class="about-btn">資料請求・お問い合わせはこちら</span>
+<p>販売管理システムの入れ替えや見直しをご検討中の方は、今の業務の流れを伺ったうえで、貴社に合う進め方をご提案します。資料もお送りします。</p>
+<span class="about-btn">自社の業務に合うか相談する</span>
 </a>
 </article>
 

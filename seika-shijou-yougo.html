@@ -291,6 +291,17 @@ footer a { color: inherit; text-decoration: none; }
 .glossary dd { margin: 4px 0 0; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .glossary .g-link { font-size: 13px; color: var(--green); white-space: nowrap; }
 .glossary .g-link::after { content: " →"; }
+
+/* mid-cta（本文の途中の相談の案内・2026-12-17） */
+.mid-cta { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; background: var(--green-pale); }
+.mid-cta p { margin: 0; }
+.mid-cta p + p { margin-top: 8px; }
+.mid-cta .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mid-cta .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.mid-cta .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.mid-cta .mc-links a:hover { opacity: .85; }
+.g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+.g-pain b { color: var(--green-dark); }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -326,22 +337,27 @@ footer a { color: inherit; text-decoration: none; }
 <h2 id="g1"><span class="no">01</span>業務の流れ</h2>
 <dl class="glossary">
 <dt>荷受<span class="yomi">にうけ</span></dt>
-<dd>産地（荷主）から届いた荷を、品目・産地・等階級・入数・量目・荷姿などとともに受け入れ、記録する業務です。卸売業者（荷受会社）のことを「荷受」と呼ぶこともあります。 <a class="g-link" href="niuke-system.html">荷受のページへ</a></dd>
+<dd>産地（荷主）から届いた荷を、品目・産地・等階級・入数・量目・荷姿などとともに受け入れ、記録する業務です。卸売業者（荷受会社）のことを「荷受」と呼ぶこともあります。 <a class="g-link" href="niuke-system.html">荷受のページへ</a><span class="g-pain"><b>現場では：</b>送り状や出荷データを見ながら手で打ち込むと、早朝の時間が削られます。vegework では、過去の入荷のコピーや出荷データの取り込みで入力を減らせます。</span></dd>
 <dt>分荷<span class="yomi">ぶんか</span></dt>
-<dd>市場に届いた荷を、どの買人（仲卸や売買参加者）へ、いくつ回すかを決めて割り当てる業務です。 <a class="g-link" href="bunka-system.html">分荷のページへ</a></dd>
+<dd>市場に届いた荷を、どの買人（仲卸や売買参加者）へ、いくつ回すかを決めて割り当てる業務です。 <a class="g-link" href="bunka-system.html">分荷のページへ</a><span class="g-pain"><b>現場では：</b>紙や Excel の分荷票は、あとで経理が打ち直すことになりがちです。vegework では、よく分荷する買人を候補に出し、分荷票もそのまま出せます。</span></dd>
 <dt>価格形成・価格登録<span class="yomi">かかくけいせい・かかくとうろく</span></dt>
-<dd>相対取引やせりで、買人へ売る値段（売値）を決めることを価格形成といいます。決まった売値と仕切値を記録するのが価格登録です。 <a class="g-link" href="kakaku-system.html">価格登録・承認のページへ</a></dd>
+<dd>相対取引やせりで、買人へ売る値段（売値）を決めることを価格形成といいます。決まった売値と仕切値を記録するのが価格登録です。 <a class="g-link" href="kakaku-system.html">価格登録・承認のページへ</a><span class="g-pain"><b>現場では：</b>上長の確認が紙や口頭だと、確かめ漏れが出ます。vegework では、売値と利益をその場で計算し、上長はひと目で確認して一括承認できます。</span></dd>
 <dt>相対取引<span class="yomi">あいたいとりひき</span></dt>
 <dd>卸売業者と買人が1対1で話し合い、数量と値段を決めて売り買いする取引です。 <a class="g-link" href="kakaku-system.html">価格登録・承認のページへ</a></dd>
 <dt>せり（競り）<span class="yomi">せり</span></dt>
 <dd>複数の買人が値を付け合い、いちばん高い値を付けた買人に売る取引の方法です。 <a class="g-link" href="kakaku-system.html">価格登録・承認のページへ</a></dd>
 <dt>仕切<span class="yomi">しきり</span></dt>
-<dd>売れた荷について産地へ支払う値段（仕切値）を決め、手数料や控除を差し引いて、産地へ支払う金額を確定させる業務です。 <a class="g-link" href="shikiri-system.html">仕切のページへ</a></dd>
+<dd>売れた荷について産地へ支払う値段（仕切値）を決め、手数料や控除を差し引いて、産地へ支払う金額を確定させる業務です。 <a class="g-link" href="shikiri-system.html">仕切のページへ</a><span class="g-pain"><b>現場では：</b>手数料や控除を手で計算すると、仕切票の誤りにつながります。vegework では、荷主ごとの控除を自動で計算します。</span></dd>
 <dt>仮仕切・本仕切<span class="yomi">かりじきり・ほんじきり</span></dt>
 <dd>まず仮の仕切値で取引を進め、売り切ってから仕切値を確定させるやり方です。確定させる仕切を本仕切といいます。 <a class="g-link" href="shikiri-system.html">仕切のページへ</a></dd>
 <dt>段仕切<span class="yomi">だんじきり</span></dt>
 <dd>1つの等階級の中で数量を分け、別の単価で仕切ることです（vegework での呼び方）。一部が傷んで売り物にならなかったときなどに使います。 <a class="g-link" href="shikiri-system.html">仕切のページへ</a></dd>
 </dl>
+<div class="mid-cta">
+<p><strong>荷受・分荷・価格登録・仕切を、紙や Excel で回していませんか。</strong></p>
+<p>市場ごとのやり方はそのままに、現場の入力と帳票を画面にまとめられます。貴社の業務の流れを伺って、どこから変えられるかをお伝えします。</p>
+<div class="mc-links"><a href="/?type=demo#contact">画面を見てみる（オンラインデモ）</a><a class="sub" href="/#contact">自社の業務に合うか相談する</a></div>
+</div>
 <h2 id="g2"><span class="no">02</span>人・会社</h2>
 <dl class="glossary">
 <dt>卸売業者（荷受会社）<span class="yomi">おろしうりぎょうしゃ（にうけがいしゃ）</span></dt>

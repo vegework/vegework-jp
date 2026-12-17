@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>分荷（ぶんか）とは？青果市場の分荷の意味と、システムにする方法 ― vegework | 株式会社ベジワーク</title>
-<meta name="description" content="分荷（ぶんか）とは、青果卸売市場に届いた荷を、どの買人（仲卸・売買参加者）へいくつ回すかを決める業務です。分荷の意味と進め方、現場の課題、紙や Excel の分荷をシステムにするときのポイントと、営業管理システム「vegework」の分荷の画面でできることを解説します。">
+<meta name="description" content="分荷（ぶんか）とは、青果卸売市場に届いた荷を、どの買人（仲卸・売買参加者）へいくつ回すかを決める業務です。早朝の時間不足・経理の打ち直し・ベテラン頼みなど、紙や Excel の分荷で起きがちな課題と、システムにするときのポイントを、実際の画面とあわせて解説します。">
 <link rel="canonical" href="https://vegework.jp/bunka-system.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="株式会社ベジワーク">
 <meta property="og:title" content="分荷（ぶんか）とは？青果市場の分荷の意味と、システムにする方法 ― vegework | 株式会社ベジワーク">
-<meta property="og:description" content="分荷（ぶんか）とは、青果卸売市場に届いた荷を、どの買人（仲卸・売買参加者）へいくつ回すかを決める業務です。分荷の意味と進め方、現場の課題、紙や Excel の分荷をシステムにするときのポイントと、営業管理システム「vegework」の分荷の画面でできることを解説します。">
+<meta property="og:description" content="分荷（ぶんか）とは、青果卸売市場に届いた荷を、どの買人（仲卸・売買参加者）へいくつ回すかを決める業務です。早朝の時間不足・経理の打ち直し・ベテラン頼みなど、紙や Excel の分荷で起きがちな課題と、システムにするときのポイントを、実際の画面とあわせて解説します。">
 <meta property="og:url" content="https://vegework.jp/bunka-system.html">
 <meta property="og:image" content="https://vegework.jp/assets/img/ogp.jpg">
 <meta property="og:locale" content="ja_JP">
@@ -20,9 +20,9 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "分荷（ぶんか）とは？青果市場の分荷の意味と、システムにする方法",
-  "description": "分荷（ぶんか）とは、青果卸売市場に届いた荷を、どの買人（仲卸・売買参加者）へいくつ回すかを決める業務です。分荷の意味と進め方、現場の課題、紙や Excel の分荷をシステムにするときのポイントと、営業管理システム「vegework」の分荷の画面でできることを解説します。",
+  "description": "分荷（ぶんか）とは、青果卸売市場に届いた荷を、どの買人（仲卸・売買参加者）へいくつ回すかを決める業務です。早朝の時間不足・経理の打ち直し・ベテラン頼みなど、紙や Excel の分荷で起きがちな課題と、システムにするときのポイントを、実際の画面とあわせて解説します。",
   "datePublished": "2026-10-30",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-17",
   "image": "https://vegework.jp/assets/img/ogp.jpg",
   "mainEntityOfPage": "https://vegework.jp/bunka-system.html",
   "author": {
@@ -195,6 +195,17 @@ footer a { color: inherit; text-decoration: none; }
 .fl-card:hover .fl-more { background: var(--green-dark); }
 .fl-card:hover .fl-more::after { transform: translateX(4px); }
 .fl-card.guide { background: var(--green-pale); border-color: var(--green); }
+
+/* mid-cta（本文の途中の相談の案内・2026-12-17） */
+.mid-cta { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; background: var(--green-pale); }
+.mid-cta p { margin: 0; }
+.mid-cta p + p { margin-top: 8px; }
+.mid-cta .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mid-cta .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.mid-cta .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.mid-cta .mc-links a:hover { opacity: .85; }
+.g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+.g-pain b { color: var(--green-dark); }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -241,6 +252,12 @@ footer a { color: inherit; text-decoration: none; }
 <li><strong>残った荷の管理が難しい。</strong>その日に分荷しきれなかった荷を、翌日以降へ正しく引き継ぐ必要があります。</li>
 </ul>
 
+<div class="mid-cta">
+<p><strong>貴社の分荷にも、当てはまるものはありませんか。</strong></p>
+<p>vegework では、よく分荷する買人を候補に出し、入力した内容から分荷票・送り状をそのまま出せます（<a href="#bunka-gamen">分荷の画面でできること</a>）。貴社の分荷のやり方を伺い、どう変わるかを具体的にお伝えします。</p>
+<div class="mc-links"><a href="/?type=demo#contact">画面を見てみる（オンラインデモ）</a><a class="sub" href="/#contact">自社の業務に合うか相談する</a></div>
+</div>
+
 <h2><span class="no">03</span>分荷をシステムにするときのポイント</h2>
 <ol>
 <li><strong>市場の順番とやり方に合わせられるか。</strong>入荷の前に分荷するのか、後に分荷するのか。等階級の分け方や分荷票の形も含めて、今のやり方のまま使えることが定着の条件です。</li>
@@ -249,7 +266,7 @@ footer a { color: inherit; text-decoration: none; }
 <li><strong>次の工程へつながるか。</strong>分荷した内容が、価格登録や仕切、そして販売管理システムへとつながるかどうかで、業務全体の効率が決まります。</li>
 </ol>
 
-<h2><span class="no">04</span>vegework の分荷の画面でできること</h2>
+<h2 id="bunka-gamen"><span class="no">04</span>vegework の分荷の画面でできること</h2>
 <figure class="shot-fig"><img src="assets/img/screens/bunka.webp" alt="vegework の入荷・分荷の画面（分荷）" width="920" height="850" loading="lazy"><figcaption>買人ごとに等階級の箱数を入れると、いちばん下の残りが減っていきます（取引先名はぼかしています）。</figcaption></figure>
 <ul>
 <li><strong>カードとマトリクスを切り替えて入力。</strong>1つの荷口を1枚のカードで扱う画面と、同じ品目の荷口をまとめて表で入れる画面を、使いやすい方に切り替えられます。</li>
@@ -277,6 +294,11 @@ footer a { color: inherit; text-decoration: none; }
 <p>はい。矢印キーで欄を移動でき、買人コード欄では「よく分荷する買人」の候補をスペースキーで選び、Enter キーで決められます。マウスに持ち替えずに入力を進められます。</p>
 <h3>Q. その日に分荷しきれなかった荷はどうなりますか？</h3>
 <p>残った荷は在庫カードとして翌日以降に引き継がれ、続けて分荷できます。在庫の荷も、分荷を終えたら価格登録へ送ります。</p>
+</div>
+
+<div class="mid-cta">
+<p><strong>今お使いの販売管理システムは、そのままで使えます。</strong></p>
+<p>vegework は、経理が使う青果の販売管理システムの前段で、営業担当者が使う営業管理システムです。入れ替えるか、並べて使うかの考え方は「<a href="seika-shijou-system.html#kumiawase">青果の販売管理システムとの組み合わせ方</a>」で紹介しています。</p>
 </div>
 
 <nav class="fl-more-pages" aria-label="ほかの機能のページ">

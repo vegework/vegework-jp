@@ -188,6 +188,17 @@ footer a { color: inherit; text-decoration: none; }
 .fl-card:hover .fl-more { background: var(--green-dark); }
 .fl-card:hover .fl-more::after { transform: translateX(4px); }
 .fl-card.guide { background: var(--green-pale); border-color: var(--green); }
+
+/* mid-cta（本文の途中の相談の案内・2026-12-17） */
+.mid-cta { margin: 32px 0; padding: 20px 22px; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; background: var(--green-pale); }
+.mid-cta p { margin: 0; }
+.mid-cta p + p { margin-top: 8px; }
+.mid-cta .mc-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.mid-cta .mc-links a { display: inline-block; padding: 9px 20px; border-radius: 999px; background: var(--green); color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; }
+.mid-cta .mc-links a.sub { background: #fff; color: var(--green-dark); border: 1px solid var(--green); }
+.mid-cta .mc-links a:hover { opacity: .85; }
+.g-pain { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+.g-pain b { color: var(--green-dark); }
 </style>
 <script src="/assets/js/entry.js" defer></script>
 </head>
@@ -267,6 +278,11 @@ footer a { color: inherit; text-decoration: none; }
 <p>はい。荷姿の文字の種類や文字数などを、販売管理システムの決まりに合わせて自動で整えます。荷受番号も同じ数え方で扱います。</p>
 <h3>Q. 入れ忘れや処理漏れを防げますか？</h3>
 <p>入荷は価格登録へ送るまで入荷一覧に残り、担当者ごとに表示されます。未処理の入荷がひと目でわかるので、処理漏れを防げます。</p>
+</div>
+
+<div class="mid-cta">
+<p><strong>今お使いの販売管理システムは、そのままで使えます。</strong></p>
+<p>vegework は、経理が使う青果の販売管理システムの前段で、営業担当者が使う営業管理システムです。入れ替えるか、並べて使うかの考え方は「<a href="seika-shijou-system.html#kumiawase">青果の販売管理システムとの組み合わせ方</a>」で紹介しています。</p>
 </div>
 
 <nav class="fl-more-pages" aria-label="ほかの機能のページ">
